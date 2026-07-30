@@ -1,23 +1,29 @@
-# Mew Under the Truck v1.4
+# Mew Under the Truck
 
-## New in v1.4
+A Gen1Recomp mod that brings the classic Mew-under-the-truck rumour to life.
 
-After Mew is caught and you return to Vermilion City, the harbor sailor resumes
-his normal S.S. Anne role.
+Speak to the sailor at the Vermilion City harbour to access a hidden maintenance route leading to the truck. Interacting with the truck starts a wild level 25 Mew encounter.
 
-He will:
+## Features
 
-- ask whether you have an S.S. Ticket;
-- acknowledge the ticket if you have it;
-- tell you that you need a ticket if you do not;
-- report that the ship has sailed if the S.S. Anne has already departed.
-
-The mod does not consume or remove the S.S. Ticket.
+- Adds an easy route to the truck near the S.S. Anne
+- Does not require Surf or the original fainting trick
+- Mew is hidden beneath the truck and does not appear on the overworld
+- Pressing **A** while facing the truck starts the encounter
+- Mew appears at level 25
+- Mew reappears if defeated
+- Mew reappears if the player runs away
+- Mew stops appearing permanently after being caught
+- The player is returned safely to Vermilion City after catching Mew
+- The harbour sailor resumes his normal S.S. Anne ticket dialogue afterward
+- The mod does not consume, remove, or modify the S.S. Ticket
 
 ## Installation
 
-Delete the old `mew_under_truck` folder completely. Copy the new folder into:
+1. Download the latest release ZIP from the **Releases** section.
+2. Extract the ZIP.
+3. Delete any older version of the `mew_under_truck` folder.
+4. Copy the new `mew_under_truck` folder into:
 
-    ~/.local/share/love/gen1recomp/mods/
-
-Restart Gen1Recomp after replacing the mod.
+```text
+~/.local/share/love/gen1recomp/mods/
