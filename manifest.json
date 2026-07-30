@@ -1,0 +1,12 @@
+{
+  "id": "mew_under_truck",
+  "name": "Mew Under the Truck",
+  "version": "1.4.0",
+  "entry": "main.lua",
+  "category": "CONTENT",
+  "priority": 200,
+  "permissions": [
+    "engine_internals"
+  ],
+  "description": "Adds an easy-access trip to the Vermilion truck. After Mew is caught, the harbor sailor resumes his normal S.S. Anne ticket dialogue."
+}
